@@ -43,7 +43,7 @@ interface.
 <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,bootstrap,python,git,github,vite,vscode" alt="Technologies: React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap, Python, Git, GitHub, Vite and VS Code" />{=html}
 </p>
 🌐 Find Me Online
-- Portfolio: joygiverportfolio
+- Portfolio: https://github.com/joygiver2u/joygivertech-portfolio
 - LinkedIn: https://www.linkedin.com/in/chinyere-ekwekwuo
 - GitHub: https://github.com/joygiver2u
 📬 Contact
